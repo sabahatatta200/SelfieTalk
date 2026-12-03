@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <g stroke="#fff" stroke-width="7">
+    <g transform="translate(250 235)"><g fill="#ff79ae"><circle cy="-42" r="38"/><circle cx="40" cy="-12" r="38"/><circle cx="25" cy="35" r="38"/><circle cx="-25" cy="35" r="38"/><circle cx="-40" cy="-12" r="38"/></g><circle r="28" fill="#ffd94a"/></g>
+    <g transform="translate(405 150) scale(.78)"><g fill="#a985ff"><circle cy="-42" r="38"/><circle cx="40" cy="-12" r="38"/><circle cx="25" cy="35" r="38"/><circle cx="-25" cy="35" r="38"/><circle cx="-40" cy="-12" r="38"/></g><circle r="28" fill="#ffe56a"/></g>
+    <g transform="translate(565 145) scale(.92)"><g fill="#ff8b5f"><circle cy="-42" r="38"/><circle cx="40" cy="-12" r="38"/><circle cx="25" cy="35" r="38"/><circle cx="-25" cy="35" r="38"/><circle cx="-40" cy="-12" r="38"/></g><circle r="28" fill="#fff06b"/></g>
+    <g transform="translate(740 235)"><g fill="#65d5ff"><circle cy="-42" r="38"/><circle cx="40" cy="-12" r="38"/><circle cx="25" cy="35" r="38"/><circle cx="-25" cy="35" r="38"/><circle cx="-40" cy="-12" r="38"/></g><circle r="28" fill="#ffe77a"/></g>
+  </g>
+  <path d="M192 282c165-120 456-124 620-2" fill="none" stroke="#4fbf78" stroke-width="14" stroke-linecap="round" opacity=".8"/>
+</svg>

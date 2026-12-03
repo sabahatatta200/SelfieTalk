@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SelfieTalk · Create a demo account</title>
+<meta name="description" content="SelfieTalk is a portfolio demo project by Sabahat Atta (software developer). Not a real social network: demo accounts and media stay in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg class='ui-brand-mark' viewBox='0 0 48 48' aria-hidden='true'%3E%3Cdefs%3E%3ClinearGradient id='brandG' x1='6' y1='6' x2='42' y2='40' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%234F5BD5'/%3E%3Cstop offset='1' stop-color='%232FA8E0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M11 7h26a7 7 0 0 1 7 7v14a7 7 0 0 1-7 7H23l-9 7v-7h-3a7 7 0 0 1-7-7V14a7 7 0 0 1 7-7Z' fill='url(%23brandG)'/%3E%3Ccircle cx='24' cy='21' r='7.2' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Ccircle cx='24' cy='21' r='2.5' fill='%23fff'/%3E%3Ccircle cx='35.5' cy='13.5' r='1.9' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="auth-page">
+<main class="auth-shell">
+<section class="auth-card">
+<p class="demo-ribbon">Portfolio demo by Sabahat Atta &middot; not a real social network</p>
+<div class="brand-lockup"><div class="brand-mark" data-brand-icon></div><div><div class="brand-name">SelfieTalk</div><div class="small muted">Selfies that start a conversation</div></div></div>
+<h1>Create a local demo account</h1>
+<p>Your demo profile is saved only in this browser. Nothing is sent anywhere.</p>
+<form id="signupForm">
+<div class="field"><label for="name">Display name</label><input id="name" required maxlength="40" placeholder="Your name"></div>
+<div class="field"><label for="username">Username</label><input id="username" required maxlength="28" placeholder="your.username"></div>
+<div class="field"><label for="email">Demo email</label><input id="email" type="email" required placeholder="you@example.test"></div>
+<div class="field"><label for="password">Demo password</label><input id="password" type="password" minlength="6" required placeholder="At least 6 characters" autocomplete="new-password"><button type="button" class="password-toggle" id="togglePassword">Show</button></div>
+<div class="auth-error hidden" id="authError"></div>
+<button class="btn accent full" type="submit">Create demo account</button>
+</form>
+<p class="auth-safety">Everything stays in this browser. Do not use a real password.</p>
+<p class="auth-links"><a href="index.html">Back to the demo login</a></p>
+</section>
+</main>
+<footer class="auth-footer"><a href="https://sabahatatta200.github.io/Portfolio/">Portfolio</a><a href="https://github.com/sabahatatta200/SelfieTalk">Source code</a><span>© 2026 SelfieTalk, a portfolio demo by Sabahat Atta</span></footer>
+<script src="js/app.js"></script>
+</body>
+</html>
